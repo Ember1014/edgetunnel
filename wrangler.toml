@@ -1,10 +1,9 @@
 name = "edgetunnel"
-main = "entry.js"
-no_bundle = true
-find_additional_modules = true
+main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
+# KV 绑定（已创建并绑定命名空间 KV）
 [[kv_namespaces]]
 binding = "KV"
 id = "cb0e444982e04195be67cabdb1384d03"
